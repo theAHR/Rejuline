@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import Image from "next/image";
+import AppImage from "@/components/ui/app-image";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -59,7 +59,7 @@ export default function ImmersiveHero({
           )}
           aria-hidden={idx !== active}
         >
-          <Image
+          <AppImage
             src={src}
             alt={`${altPrefix} ${idx + 1}`}
             fill

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import AppImage from "@/components/ui/app-image";
 import { featuredProducts } from "@/lib/content/products/registry";
 import type { Locale } from "@/lib/i18n/config";
 
@@ -37,7 +37,7 @@ export default function RelatedStrip({ locale, title }: Props) {
               className="group relative overflow-hidden bg-void"
             >
               <div className="relative aspect-[3/4]">
-                <Image
+                <AppImage
                   src={product.image}
                   alt={product.name[locale]}
                   fill

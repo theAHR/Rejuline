@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
+import AppImage from "@/components/ui/app-image";
 import { X } from "lucide-react";
 import type { Locale } from "@/lib/i18n/config";
 import { blogPosts } from "@/lib/content/blog";
@@ -48,7 +48,7 @@ export default function BlogPageClient({ locale }: Props) {
               className="group overflow-hidden border border-charcoal/10 bg-bone text-left transition-colors hover:border-copper/40 hover:bg-parchment/60"
             >
               <div className="relative aspect-[16/10] overflow-hidden">
-                <Image
+                <AppImage
                   src={post.image}
                   alt={post.title}
                   fill
@@ -86,7 +86,7 @@ export default function BlogPageClient({ locale }: Props) {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="relative aspect-[16/9]">
-              <Image src={active.image} alt={active.title} fill className="object-cover" />
+              <AppImage src={active.image} alt={active.title} fill className="object-cover" />
               <button
                 type="button"
                 onClick={() => setActiveId(null)}

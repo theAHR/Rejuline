@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import { usePathname } from "next/navigation";
+import AppImage from "@/components/ui/app-image";
 import { Menu, X } from "lucide-react";
 import { navigation } from "@/lib/content/navigation";
 import type { Locale } from "@/lib/i18n/config";
@@ -30,6 +31,9 @@ export default function Header({ locale }: Props) {
     };
   }, [mobileOpen]);
 
+  const pathname = usePathname();
+  const lightTop = /\/(blog|rejutech)(\/|$)/.test(pathname);
+
   const items = navigation.filter(
     (item) => !item.locales || item.locales.includes(locale)
   );
@@ -41,17 +45,24 @@ export default function Header({ locale }: Props) {
           "fixed inset-x-0 top-0 z-50 transition-[background-color,padding,color] duration-300",
           scrolled
             ? "bg-void/95 py-3 text-parchment backdrop-blur-md"
-            : "bg-transparent py-5 text-white"
+            : lightTop
+              ? "bg-transparent py-5 text-charcoal"
+              : "bg-transparent py-5 text-white"
         )}
       >
         <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 lg:px-10">
           <Link href={`/${locale}`} className="relative z-10">
-            <Image
+            <AppImage
               src="/company-logo.png"
               alt="Rejuline"
               width={150}
               height={30}
-              className="h-7 w-auto object-contain brightness-0 invert transition-[filter] duration-300"
+              className={cn(
+                "h-7 w-auto object-contain transition-[filter] duration-300",
+                scrolled || !lightTop
+                  ? "brightness-0 invert"
+                  : "drop-shadow-sm"
+              )}
               priority
             />
           </Link>
@@ -66,7 +77,9 @@ export default function Header({ locale }: Props) {
                       "font-mono text-[11px] uppercase tracking-[0.25em] transition-colors",
                       scrolled
                         ? "text-parchment/70 group-hover:text-copper-soft"
-                        : "text-white/85 group-hover:text-white"
+                        : lightTop
+                          ? "text-charcoal/70 group-hover:text-moss"
+                          : "text-white/85 group-hover:text-white"
                     )}
                   >
                     {item.label[locale]}
@@ -91,7 +104,9 @@ export default function Header({ locale }: Props) {
                     "font-mono text-[11px] uppercase tracking-[0.25em] transition-colors",
                     scrolled
                       ? "text-parchment/70 hover:text-copper-soft"
-                      : "text-white/85 hover:text-white"
+                      : lightTop
+                        ? "text-charcoal/70 hover:text-moss"
+                        : "text-white/85 hover:text-white"
                   )}
                 >
                   {item.label[locale]}
@@ -101,7 +116,7 @@ export default function Header({ locale }: Props) {
           </nav>
 
           <div className="flex items-center gap-3">
-            <LanguageSwitcher locale={locale} inverted />
+            <LanguageSwitcher locale={locale} inverted={scrolled || !lightTop} />
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
@@ -109,7 +124,9 @@ export default function Header({ locale }: Props) {
                 "flex h-10 w-10 items-center justify-center border lg:hidden",
                 scrolled
                   ? "border-parchment/30 text-parchment"
-                  : "border-white/40 text-white"
+                  : lightTop
+                    ? "border-charcoal/20 text-charcoal"
+                    : "border-white/40 text-white"
               )}
               aria-label="Open menu"
             >

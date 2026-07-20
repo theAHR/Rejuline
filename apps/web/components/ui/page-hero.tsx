@@ -1,4 +1,4 @@
-import Image from "next/image";
+import AppImage from "@/components/ui/app-image";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -34,7 +34,7 @@ export default function PageHero({
     >
       {hasImage && (
         <>
-          <Image
+          <AppImage
             src={image!}
             alt={imageAlt ?? title}
             fill

@@ -1,5 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
+import AppImage from "@/components/ui/app-image";
 import { footerContent, navigation } from "@/lib/content/navigation";
 import type { Locale } from "@/lib/i18n/config";
 
@@ -17,7 +17,7 @@ export default function Footer({ locale }: Props) {
     <footer className="bg-void text-parchment">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-6 py-20 lg:grid-cols-12 lg:px-10">
         <div className="lg:col-span-4">
-          <Image
+          <AppImage
             src="/company-logo.png"
             alt="Rejuline"
             width={160}

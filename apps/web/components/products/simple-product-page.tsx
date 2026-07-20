@@ -1,4 +1,4 @@
-import Image from "next/image";
+import AppImage from "@/components/ui/app-image";
 import type { ProductConfig } from "@/lib/content/products/registry";
 import type { Locale } from "@/lib/i18n/config";
 import PageHero from "@/components/ui/page-hero";
@@ -45,7 +45,7 @@ export default function SimpleProductPage({ product, locale }: Props) {
 
           {content.image && (
             <div className="relative aspect-[3/4] overflow-hidden bg-parchment lg:col-span-4 lg:col-start-9">
-              <Image
+              <AppImage
                 src={content.image}
                 alt={title}
                 fill

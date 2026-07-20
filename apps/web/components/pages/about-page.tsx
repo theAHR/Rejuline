@@ -1,4 +1,3 @@
-import Image from "next/image";
 import type { Locale } from "@/lib/i18n/config";
 import PageHero from "@/components/ui/page-hero";
 import PageSection, { Prose, SectionLabel } from "@/components/ui/page-section";

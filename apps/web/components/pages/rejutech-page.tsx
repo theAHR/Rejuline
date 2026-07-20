@@ -1,4 +1,4 @@
-import Image from "next/image";
+import AppImage from "@/components/ui/app-image";
 import type { Locale } from "@/lib/i18n/config";
 import PageHero from "@/components/ui/page-hero";
 
@@ -72,7 +72,7 @@ export default function RejutechPage({ locale }: { locale: Locale }) {
                 {String(index + 1).padStart(2, "0")}
               </span>
               <div className="flex h-36 w-full items-center justify-center sm:h-44">
-                <Image
+                <AppImage
                   src={item.image}
                   alt=""
                   width={200}
@@ -127,7 +127,7 @@ export default function RejutechPage({ locale }: { locale: Locale }) {
                         : "border-copper/30 bg-bone"
                     }`}
                   >
-                    <Image
+                    <AppImage
                       src={item.image}
                       alt={item.title[locale]}
                       width={520}
