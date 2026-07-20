@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "title": "Rejuline — Bilim Destekli Doğal Sağlık",
+    "description": "Klinik hassasiyet ve botanik bilgelikle üretilmiş premium sağlık takviyeleri. Rejuline'ın üç imza formülünü keşfedin."
+  },
+  "nav": {
+    "products": "Ürünler",
+    "science": "Bilim",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "shopNow": "Hemen Al"
+  },
+  "hero": {
+    "badge": "Klinik Formül · Bitki Gücü",
+    "title": "Bedeninizi yenileyin.",
+    "titleAccent": "Hayatınıza tazelik katın.",
+    "subtitle": "Rejuline, ileri beslenme bilimini doğanın en seçkin bileşenleriyle birleştirir — canlı, dengeli ve gerçekten yaşam dolu hissetmeniz için tasarlanmış üç premium formül.",
+    "ctaPrimary": "Ürünleri Keşfet",
+    "ctaSecondary": "Bilimimiz",
+    "stat1Value": "%98",
+    "stat1Label": "Müşteri memnuniyeti",
+    "stat2Value": "12+",
+    "stat2Label": "Klinik çalışma",
+    "stat3Value": "%100",
+    "stat3Label": "Temiz etiket sözü"
+  },
+  "products": {
+    "badge": "Koleksiyonumuz",
+    "title": "Üç formül.",
+    "titleAccent": "Tek felsefe.",
+    "subtitle": "Her Rejuline ürünü, formülasyon sanatının bir başyapıtıdır — hassas dozajlar, premium kaynaklar ve hissedebileceğiniz sonuçlar.",
+    "learnMore": "Daha Fazla",
+    "comingSoon": "Detaylar yakında",
+    "items": [
+      {
+        "id": "vitality",
+        "name": "Vitality Core",
+        "tagline": "Günlük Enerji ve Bağışıklık",
+        "description": "Adaptogenler, temel vitaminler ve bağışıklık destekleyici bitkisel içeriklerle sürdürülebilir canlılık için kapsamlı günlük temel.",
+        "benefits": ["Enerji desteği", "Bağışıklık savunması", "Stres dengesi"],
+        "accent": "emerald"
+      },
+      {
+        "id": "radiance",
+        "name": "Radiance Glow",
+        "tagline": "İçten Güzellik",
+        "description": "Cilt, saç ve tırnakları içeriden beslemek için formüle edilmiş kolajen peptitleri, hyaluronik asit ve antioksidan açısından zengin ekstraktlar.",
+        "benefits": ["Cilt nemlendirme", "Saç güçlendirme", "Antioksidan koruma"],
+        "accent": "rose"
+      },
+      {
+        "id": "restore",
+        "name": "Restore Sleep",
+        "tagline": "Derin Dinlenme ve Toparlanma",
+        "description": "Onarıcı uykuyu ve gece boyunca hücresel yenilenmeyi desteklemek için magnezyum, L-teanin ve sakinleştirici bitkilerden oluşan nazik gece karışımı.",
+        "benefits": ["Derin uyku", "Kas toparlanması", "Sakin zihin"],
+        "accent": "indigo"
+      }
+    ]
+  },
+  "science": {
+    "badge": "Rejuline Farkı",
+    "title": "Bilimin buluştuğu yer",
+    "titleAccent": "doğanın bilgeliği",
+    "subtitle": "Her formül titiz testlerden geçer. Her bileşen izlenebilir. Her parti en yüksek farmasötik standartlarda üretilir.",
+    "features": [
+      {
+        "title": "Klinik Dozaj",
+        "description": "Etken maddeler kanıtlanmış etkili seviyelerde — asla etiket için düşük dozajlanmaz."
+      },
+      {
+        "title": "Bağımsız Test",
+        "description": "Bağımsız laboratuvarlar her partide saflık, güç ve kontaminant yokluğunu doğrular."
+      },
+      {
+        "title": "Sürdürülebilir Kaynak",
+        "description": "Tam tedarik zinciri şeffaflığıyla sertifikalı çiftliklerden etik hasat edilmiş bitkiler."
+      },
+      {
+        "title": "Biyoyararlanabilir Formlar",
+        "description": "Vücudunuzun gerçekten emdiği premium besin formları — metillenmiş B vitaminleri, şelatlı mineraller ve daha fazlası."
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Gerçek Hikâyeler",
+    "title": "Dünya genelinde",
+    "titleAccent": "binlerce kişi seviyor",
+    "items": [
+      {
+        "quote": "Sayısız takviye denedim ama Rejuline farklı. İki hafta içinde yıllardır hissetmediğim kadar enerjik ve odaklı hissettim.",
+        "author": "Sarah M.",
+        "role": "Sağlık Koçu, Londra"
+      },
+      {
+        "quote": "Radiance Glow cildimi dönüştürdü. Arkadaşlarım sürekli sırrımı soruyor — Rejuline.",
+        "author": "Elif K.",
+        "role": "Mimar, İstanbul"
+      },
+      {
+        "quote": "Restore Sleep sonunda ihtiyacım olan derin dinlenmeyi sağladı. Yorgun değil, dinç uyanıyorum.",
+        "author": "James R.",
+        "role": "Maraton Koşucusu, Berlin"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Yenilenme yolculuğunuza başlayın",
+    "subtitle": "Rejuline topluluğuna katılın ve premium, bilim destekli beslenmenin farkını yaşayın.",
+    "button": "Bugün Başlayın",
+    "note": "75$ üzeri siparişlerde ücretsiz kargo · 30 gün memnuniyet garantisi"
+  },
+  "footer": {
+    "tagline": "Bilime dayalı premium sağlık.",
+    "products": "Ürünler",
+    "company": "Şirket",
+    "support": "Destek",
+    "links": {
+      "vitality": "Vitality Core",
+      "radiance": "Radiance Glow",
+      "restore": "Restore Sleep",
+      "about": "Hakkımızda",
+      "science": "Bilimimiz",
+      "careers": "Kariyer",
+      "faq": "SSS",
+      "shipping": "Kargo",
+      "contact": "İletişim"
+    },
+    "newsletter": {
+      "title": "Haberdar olun",
+      "placeholder": "E-posta adresiniz",
+      "button": "Abone Ol"
+    },
+    "copyright": "© {year} Rejuline. Tüm hakları saklıdır.",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları"
+  }
+}

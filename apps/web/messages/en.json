@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "title": "Rejuline — Science-Backed Wellness, Naturally",
+    "description": "Premium health supplements crafted with clinical precision and botanical wisdom. Discover Rejuline's three signature formulations."
+  },
+  "nav": {
+    "products": "Products",
+    "science": "Science",
+    "about": "About",
+    "contact": "Contact",
+    "shopNow": "Shop Now"
+  },
+  "hero": {
+    "badge": "Clinically Formulated · Plant-Powered",
+    "title": "Renew your body.",
+    "titleAccent": "Rejuvenate your life.",
+    "subtitle": "Rejuline combines cutting-edge nutritional science with nature's finest ingredients — three premium formulations designed to help you feel vibrant, balanced, and truly alive.",
+    "ctaPrimary": "Explore Products",
+    "ctaSecondary": "Our Science",
+    "stat1Value": "98%",
+    "stat1Label": "Customer satisfaction",
+    "stat2Value": "12+",
+    "stat2Label": "Clinical studies",
+    "stat3Value": "100%",
+    "stat3Label": "Clean label promise"
+  },
+  "products": {
+    "badge": "Our Collection",
+    "title": "Three formulas.",
+    "titleAccent": "One philosophy.",
+    "subtitle": "Each Rejuline product is a masterwork of formulation — precise dosages, premium sourcing, and results you can feel.",
+    "learnMore": "Learn More",
+    "comingSoon": "Full details coming soon",
+    "items": [
+      {
+        "id": "vitality",
+        "name": "Vitality Core",
+        "tagline": "Daily Energy & Immunity",
+        "description": "A comprehensive daily foundation with adaptogens, essential vitamins, and immune-supporting botanicals for sustained vitality.",
+        "benefits": ["Energy support", "Immune defense", "Stress balance"],
+        "accent": "emerald"
+      },
+      {
+        "id": "radiance",
+        "name": "Radiance Glow",
+        "tagline": "Beauty From Within",
+        "description": "Collagen peptides, hyaluronic acid, and antioxidant-rich extracts formulated to nourish skin, hair, and nails from the inside out.",
+        "benefits": ["Skin hydration", "Hair strength", "Antioxidant protection"],
+        "accent": "rose"
+      },
+      {
+        "id": "restore",
+        "name": "Restore Sleep",
+        "tagline": "Deep Rest & Recovery",
+        "description": "A gentle nighttime blend of magnesium, L-theanine, and calming herbs to support restorative sleep and overnight cellular renewal.",
+        "benefits": ["Deep sleep", "Muscle recovery", "Calm mind"],
+        "accent": "indigo"
+      }
+    ]
+  },
+  "science": {
+    "badge": "The Rejuline Difference",
+    "title": "Where science meets",
+    "titleAccent": "nature's wisdom",
+    "subtitle": "Every formula undergoes rigorous testing. Every ingredient is traceable. Every batch is crafted to the highest pharmaceutical-grade standards.",
+    "features": [
+      {
+        "title": "Clinical Dosing",
+        "description": "Active ingredients at proven effective levels — never under-dosed for label appeal."
+      },
+      {
+        "title": "Third-Party Tested",
+        "description": "Independent labs verify purity, potency, and absence of contaminants in every batch."
+      },
+      {
+        "title": "Sustainable Sourcing",
+        "description": "Ethically harvested botanicals from certified farms with full supply-chain transparency."
+      },
+      {
+        "title": "Bioavailable Forms",
+        "description": "Premium nutrient forms your body actually absorbs — methylated B vitamins, chelated minerals, and more."
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Real Stories",
+    "title": "Loved by thousands",
+    "titleAccent": "worldwide",
+    "items": [
+      {
+        "quote": "I've tried countless supplements, but Rejuline is different. Within two weeks I felt more energized and focused than I have in years.",
+        "author": "Sarah M.",
+        "role": "Wellness Coach, London"
+      },
+      {
+        "quote": "Radiance Glow transformed my skin. Friends keep asking what my secret is — it's Rejuline.",
+        "author": "Elif K.",
+        "role": "Architect, Istanbul"
+      },
+      {
+        "quote": "Restore Sleep finally gave me the deep rest I needed. I wake up refreshed instead of groggy.",
+        "author": "James R.",
+        "role": "Marathon Runner, Berlin"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Begin your renewal journey",
+    "subtitle": "Join the Rejuline community and experience the difference that premium, science-backed nutrition can make.",
+    "button": "Get Started Today",
+    "note": "Free shipping on orders over $75 · 30-day satisfaction guarantee"
+  },
+  "footer": {
+    "tagline": "Premium wellness, rooted in science.",
+    "products": "Products",
+    "company": "Company",
+    "support": "Support",
+    "links": {
+      "vitality": "Vitality Core",
+      "radiance": "Radiance Glow",
+      "restore": "Restore Sleep",
+      "about": "About Us",
+      "science": "Our Science",
+      "careers": "Careers",
+      "faq": "FAQ",
+      "shipping": "Shipping",
+      "contact": "Contact"
+    },
+    "newsletter": {
+      "title": "Stay in the loop",
+      "placeholder": "Your email address",
+      "button": "Subscribe"
+    },
+    "copyright": "© {year} Rejuline. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

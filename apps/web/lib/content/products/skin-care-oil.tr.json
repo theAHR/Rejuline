@@ -1,0 +1,123 @@
+[
+  {
+    "eyebrow": "Rejuline® Skin Care Oil",
+    "heading": "Cildinizin Doğal Dengesini Yeniden Hissettirin",
+    "description": "Güzel görünen bir cilt, yalnızca yüzeysel nemden daha fazlasına ihtiyaç duyar. Cildin daha yumuşak, daha aydınlık, daha pürüzsüz ve daha genç görünmesine yardımcı olan şey; konforu ve görünümü destekleyen dengeli bir bakım rutinidir.\n\nRejuline Skin Care Oil bu anlayışla geliştirilmiştir: saf, virgin ve değerli içeriklerle hazırlanmış, cildin daha dengeli, esnek ve ışıltılı görünümünü desteklemeye yönelik seçkin ve yüksek kaliteli bir kozmetik bakım yağıdır.",
+    "extraText": "Düzenli kozmetik kullanımda cilt zamanla şu şekilde görünebilir:",
+    "bullets": [
+      "daha yumuşak ve daha pürüzsüz",
+      "daha az kuru görünümlü ve daha az gergin hissettiren",
+      "daha taze ve daha eşit görünümlü",
+      "ince çizgi ve kırışıklık görünümünden daha az etkilenmiş"
+    ]
+  },
+  {
+    "eyebrow": "Cilt, Su ve Lipid Dengesine İhtiyaç Duyar",
+    "description": "Cildin görünür kalitesi hem suyu seven hem de lipidi seven yapılarla ilişkilidir. Cildin daha esnek, daha pürüzsüz ve bakımlı görünmesi için bu iki yönün de düzenli bir cilt bakım rutini içinde desteklenmesi önemlidir. Rejuline Skin Care Oil, cilt bakımının lipit bazlı yönünü desteklemek üzere tasarlanmıştır.",
+    "extraText": "Bu ritüeli tamamlamak için, yağı kullandıktan yaklaşık 30 dakika sonra cilde az miktarda su uygulayın. Böylece basit iki aşamalı bir rutin oluşur: önce değerli bir yağ, ardından temiz sudan hafif bir dokunuş."
+  },
+  {
+    "eyebrow": "Sıradan Bir Yağdan Daha Fazlası",
+    "description": "Rejuline Skin Care Oil basit, günlük bir yağ değildir. Cildi ağırlaştırmadan yumuşaklık, pürüzsüzlük ve kozmetik denge hissini desteklemek için özenle seçilmiş doğal, virgin ve özel yağlarla hazırlanmıştır.\n\nRejuline Skin Care Oil’i farklı kılan yalnızca içerikleri değil, formülün arkasındaki yaklaşımdır: sadelik, saflık ve cildin doğal kozmetik ihtiyaçlarıyla uyum içinde bakım."
+  },
+  {
+    "eyebrow": "Kremler ve Losyonların Zayıf Noktası",
+    "description": "Çoğu krem ve losyon su ile yağların birleşiminden oluşur. Bu karışımın stabil kalması ve uygun dokuyu koruması için çoğu zaman destekleyici ajanlara ve stabilizatörlere ihtiyaç duyulur. Rejuline Skin Care Oil’de yaklaşım farklıdır: yağlar gereksiz bir karmaşıklık olmadan, saf halleriyle kullanılır.\n\nBu rutinde cilt önce yağ bazlı kozmetik unsurları alır; su ise bir sonraki adımda ayrı olarak uygulanır. Böylece daha hafif, daha rafine ve daha saf bir cilt bakım deneyimi oluşur."
+  },
+  {
+    "eyebrow": "Kozmetik Konfor İhtiyacı İşaretleri",
+    "description": "Cildiniz:",
+    "extraText": "cildinizi basit, besleyici ve yağ bazlı bir kozmetik bakım rutiniyle desteklemenin zamanı gelmiş olabilir.",
+    "bullets": [
+      "kuru görünüyorsa",
+      "pürüzlü hissediliyor ve eski yumuşaklığını kısmen kaybetmişse",
+      "kuruluğa bağlı olarak daha az konforlu hissediliyorsa",
+      "gergin veya yorgun görünüyorsa",
+      "ince çizgi ve kırışıklık görünümünü daha belirgin gösteriyorsa"
+    ]
+  },
+  {
+    "type": "ingredients",
+    "eyebrow": "Ana İçerikler",
+    "ingredients": [
+      {
+        "id": "watermelon",
+        "title": "Soğuk Sıkım Karpuz Çekirdeği Yağı",
+        "shortText": "Son derece hafif ve hızlı emilen bir yağdır. Cildin yumuşaklık ve esneklik hissini korumaya yardımcı olur. Ağır bir his bırakmadan cildin daha konforlu hissedilmesine ve daha pürüzsüz görünmesine destek verir.",
+        "longText": "Bu yağ, özellikle Afrika’nın Kalahari Çölü gibi sert iklim koşullarına sahip bazı bölgelerinde cilt bakımında uzun zamandır değer görmüştür. Soğuk sıkım yöntemi, yağın doğal olarak bulunan yağ asitlerinin ve değerli bileşenlerinin korunmasına yardımcı olur. Gerçek anlamda virgin, taze ve soğuk sıkım olan yüksek kaliteli örnekleri sınırlı ve değerlidir."
+      },
+      {
+        "id": "black-plum",
+        "title": "Soğuk Sıkım Siyah Erik Çekirdeği Yağı",
+        "shortText": "Zengin ve değerli bir yağdır. Cildin esneklik hissini destekleyerek daha yumuşak, daha pürüzsüz ve daha genç görünümlü bir cilt görünümüne katkıda bulunur.",
+        "longText": "Son yıllarda lüks cilt bakımı içerikleri arasında özel bir yer edinmiştir. Doğal olarak bulunan E vitamini, polifenoller ve yağ asitleri; cildin görünümünü destekleme açısından bu yağı değerli kılar. Düzenli kozmetik kullanımda ince çizgi görünümünün daha az belirgin görünmesine ve daha rafine bir cilt görünümünün desteklenmesine yardımcı olabilir."
+      },
+      {
+        "id": "coconut",
+        "title": "Soğuk Sıkım Hindistan Cevizi Yağı",
+        "shortText": "Besleyici ve bilinen bir yağdır. Kuruluk ve pürüzlülük görünümünü azaltmaya yardımcı olurken ciltte daha yüksek bir konfor hissi sağlar.",
+        "longText": "Hindistan cevizi yağı, tropikal bölgelerde cilt bakımında geleneksel olarak kullanılan en eski yağlardan biridir. Zengin dokusu, cildin daha az kuru ve daha az gergin hissedilmesine yardımcı olurken yumuşaklık ve konfor hissini artırır. Saf, doğal ve soğuk sıkım Hindistan cevizi yağı, sıradan ticari kalitelerden belirgin şekilde farklıdır."
+      },
+      {
+        "id": "iris",
+        "title": "Doğal İris Esansı",
+        "shortText": "Rejuline Skin Care Oil’e lüks ve ayırt edici bir kimlik kazandıran; cilt görünümünün tazeliğini ve uyumunu destekleyen rafine, nadir ve değerli bir içeriktir.",
+        "longText": "İris, klasik Avrupa güzellik ve parfümeri geleneğinde uzun süredir seçkin bir yere sahiptir. Kokusu ve özü; zarafet, özgünlük ve kaliteyi simgeler. Doğal iris esansı, formüle daha sofistike ve özel bir karakter kazandırır."
+      }
+    ]
+  },
+  {
+    "eyebrow": "Rejuline Skin Care Oil’in Kozmetik Faydaları",
+    "description": "Rejuline Skin Care Oil’in düzenli kozmetik kullanımında cilt:",
+    "bullets": [
+      "daha yumuşak hissedebilir",
+      "daha az kuru hissedebilir",
+      "daha az gergin hissedebilir",
+      "daha taze ve daha dengeli görünebilir",
+      "ince çizgi ve kırışıklık görünümünü daha az belirgin gösterebilir",
+      "özellikle yüzde daha ışıltılı ve daha iyi tonlanmış görünebilir"
+    ],
+    "extraText": "Bu etkiler, cildi ağırlaştırmadan ve bakım rutinini gereksiz karmaşık içeriklerle doldurmadan, hedefe yönelik ve minimal bir cilt bakım yaklaşımından kaynaklanır."
+  },
+  {
+    "eyebrow": "Kullanım Şekli",
+    "description": "Cildi temizleyin. Cilde birkaç damla yağ uygulayın. Emilene kadar nazikçe masaj yapın. Yaklaşık 30 dakika sonra, az miktarda mineral su veya kaynatılıp soğutulmuş su ile cildi hafifçe nemlendirin. Bu adım için pamuk veya Rejutech Water Atomizer kullanılabilir. En iyi kozmetik görünüm için düzenli olarak günde iki kez kullanılması önerilir."
+  },
+  {
+    "eyebrow": "Düzenli Kullanımda Ne Bekleyebilirsiniz?",
+    "description": "Rejuline Skin Care Oil’in düzenli kullanımında cilt zamanla:",
+    "bullets": [
+      "daha yumuşak hissedebilir",
+      "daha pürüzsüz ve daha zarif bir görünüme kavuşabilir",
+      "daha taze ve daha aydınlık görünebilir",
+      "daha az kuru ve daha az yorgun görünebilir",
+      "ince çizgi görünümünü daha az belirgin gösterebilir"
+    ]
+  },
+  {
+    "eyebrow": "Sonuçları Daha Net Görmek İçin Öneri",
+    "description": "Başlamadan önce cildinizin fotoğraflarını aynı ışık koşullarında, birkaç farklı açıdan çekin. Bir haftalık düzenli kullanım sonrasında aynı koşullarda yeni fotoğraflar çekin ve karşılaştırın. Zamanla oluşan kozmetik değişiklikler bazen fotoğraflarda daha kolay fark edilir."
+  },
+  {
+    "eyebrow": "Rejuline Vaadi",
+    "description": "Rejuline Skin Care Oil’in düzenli kullanımı cildin şu şekilde görünmesine yardımcı olabilir:",
+    "bullets": [
+      "daha yumuşak ve daha pürüzsüz",
+      "kırışıklık görünümünden daha az etkilenmiş",
+      "doku olarak daha eşit",
+      "daha taze ve daha ışıltılı"
+    ],
+    "extraText": "Kuruluk, ton eşitsizliği, gerginlik veya yorgun görünümlü cilt gibi görünür kozmetik konular; cilt basit ve uyumlu bir bakım rutiniyle desteklendiğinde daha iyi yönetilebilir. Rejuline Skin Care Oil bu bakış açısıyla geliştirilmiştir: ciltte denge, yumuşaklık ve doğal güzellik hissini desteklemek için."
+  },
+  {
+    "eyebrow": "Neden Rejuline Skin Care Oil?",
+    "description": "Çünkü cilt bakımı şu özellikleri taşıdığında daha değerli hale gelir:",
+    "bullets": [
+      "formülün sade ama akıllı olması",
+      "içeriklerin saf ve özenle seçilmiş olması",
+      "sonucun cildin doğal görünümünde fark edilmesi",
+      "ürünün gerçek anlamda lüks ve özgün bakım hissi vermesi"
+    ],
+    "extraText": "Rejuline Skin Care Oil, bir cilt bakım ürününden yalnızca yumuşaklık değil; denge, kalite ve kalıcı güzellik hissi arayanlar için tasarlanmıştır."
+  }
+]
